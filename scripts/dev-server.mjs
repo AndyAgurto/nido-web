@@ -48,6 +48,8 @@ function resolveSafeFilePath(rootDir, requestUrl = '/') {
   let relativePath = decodedPath === '/' ? 'index.html' : decodedPath.replace(/^\/+/, '');
   if (relativePath === 'privacidad') {
     relativePath = 'privacidad.html';
+  } else if (relativePath === 'terminos') {
+    relativePath = 'terminos.html';
   }
 
   const resolvedPath = path.resolve(rootDir, relativePath);
@@ -152,6 +154,7 @@ function startServer() {
     console.log(`Nido Web ejecutándose en:`);
     console.log(`  Landing:    http://localhost:${port}/`);
     console.log(`  Privacidad: http://localhost:${port}/privacidad.html`);
+    console.log(`  Términos:   http://localhost:${port}/terminos.html`);
     console.log('Presiona Ctrl+C para detener el servidor.');
   });
 }

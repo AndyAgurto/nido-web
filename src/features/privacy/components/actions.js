@@ -14,7 +14,7 @@ export function initPrivacyActions() {
       const url = window.location.href.split('#')[0];
       try {
         await copyToClipboard(url);
-        showToast('Enlace de la Política de Privacidad copiado.');
+        showToast('Enlace del documento copiado.');
       } catch {
         showToast('No se pudo copiar automáticamente; copia la URL desde la barra del navegador.');
       }

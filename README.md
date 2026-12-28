@@ -50,18 +50,18 @@ npm run dev
 Abre en tu navegador:
 - Landing: `http://localhost:3000/`
 - Política de Privacidad: `http://localhost:3000/privacidad.html`
+- Condiciones del Servicio: `http://localhost:3000/terminos.html`
 
 ---
 
-## Enlace para Google Play Console
+## Enlaces para Google Play Console
 
-Una vez publicado este sitio estático en tu alojamiento gratuito, coloca en **Google Play Console → Contenido de la app → Política de privacidad** la URL directa:
+Una vez publicado este sitio estático en tu alojamiento gratuito con HTTPS, registra estas URLs directas:
 
-```text
-https://<tu-dominio-gratuito>/privacidad.html
-```
+- **Política de Privacidad:** `https://<tu-dominio-gratuito>/privacidad.html`
+- **Condiciones del Servicio:** `https://<tu-dominio-gratuito>/terminos.html`
 
-La página `privacidad.html` incluye todo el texto legal en HTML estático puro (legible sin JavaScript), declaración explícita de cero permiso `INTERNET`, tabla real de permisos Android, retención/eliminación de datos, privacidad de menores y contacto oficial de **AA Consultoría y Desarrollo**.
+Ambas páginas están redactadas en HTML estático puro (legibles sin JavaScript y sin restricciones geográficas), específicas para **Nido (`com.AA.nido`)** de **AA Consultoría y Desarrollo**.
 
 ---
 
