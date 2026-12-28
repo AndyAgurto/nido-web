@@ -5,7 +5,7 @@
 export const SITE_CONFIG = Object.freeze({
   appName: 'Nido',
   appSubtitle: 'Finanzas del Hogar',
-  packageId: 'com.nido.nido',
+  packageId: 'com.AA.nido',
   appVersion: '1.0.0',
   developerCompany: 'AA Consultoría y Desarrollo',
   developerCredit: 'Elaborado por AA Consultoría y Desarrollo',

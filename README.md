@@ -1,6 +1,6 @@
 # Nido Web — Landing Page, Política de Privacidad y Centro Demo
 
-Sitio web estático oficial de **Nido — Finanzas del Hogar** (`com.nido.nido`), **elaborado por AA Consultoría y Desarrollo** (`https://andyagurto.github.io`), construido con arquitectura **Feature-Sliced Design**, cero dependencias externas y listo para publicarse de inmediato en alojamiento estático gratuito.
+Sitio web estático oficial de **Nido — Finanzas del Hogar** (`com.AA.nido`), **elaborado por AA Consultoría y Desarrollo** (`https://andyagurto.github.io`), construido con arquitectura **Feature-Sliced Design**, cero dependencias externas y listo para publicarse de inmediato en alojamiento estático gratuito.
 
 ---
 

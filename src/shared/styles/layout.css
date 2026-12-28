@@ -107,6 +107,60 @@
   gap: var(--space-2);
 }
 
+/* Switch segmentado Claro / Oscuro (claro, táctil, sin ambigüedad) */
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  gap: 2px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-subtle);
+}
+
+.theme-switch__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 38px;
+  min-height: 36px;
+  padding: 0 0.65rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.theme-switch__btn:hover {
+  color: var(--color-text);
+}
+
+.theme-switch__btn.is-active,
+.theme-switch__btn[aria-pressed="true"] {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.theme-switch__label {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .theme-switch__label {
+    display: inline;
+  }
+}
+
 .icon-btn {
   display: inline-flex;
   align-items: center;

@@ -1,5 +1,5 @@
 import { SITE_CONFIG } from './config.js';
-import { initTheme, getActiveTheme, toggleTheme } from './theme.js';
+import { initTheme, getActiveTheme, setTheme, toggleTheme } from './theme.js';
 import { initSharedHeader } from '../shared/components/header.js';
 import { qsa } from '../shared/lib/dom.js';
 import { mountPrivacyFeature } from '../features/privacy/index.js';
@@ -52,6 +52,7 @@ function bootstrap() {
   hydrateSiteBindings();
 
   initSharedHeader({
+    onSetTheme: setTheme,
     onToggleTheme: toggleTheme,
     getTheme: getActiveTheme,
   });
