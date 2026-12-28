@@ -1,0 +1,14 @@
+{
+  "name": "nido-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page, Política de Privacidad y Centro Demo de Nido — Elaborado por AA Consultoría y Desarrollo",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "start": "node scripts/dev-server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

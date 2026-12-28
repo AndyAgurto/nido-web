@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidad — Nido (Finanzas del Hogar)</title>
+    <meta
+      name="description"
+      content="Política de Privacidad oficial de Nido (com.nido.nido), elaborado por AA Consultoría y Desarrollo: finanzas del hogar 100 % local, sin internet, sin rastreadores y con control total de tus datos."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0D5D38" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Política de Privacidad — Nido (Finanzas del Hogar)" />
+    <meta
+      property="og:description"
+      content="Conoce cómo Nido protege tus finanzas familiares: 100 % local en tu dispositivo, cero permiso de internet, sin servidores externos ni publicidad."
+    />
+    <meta property="og:image" content="assets/images/app_icon.png" />
+
+    <link rel="icon" type="image/png" href="assets/images/app_icon.png" />
+
+    <!-- Evitar parpadeo de tema antes del primer pintado -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nido_web_theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Estilos compartidos y del feature Privacy -->
+    <link rel="stylesheet" href="src/shared/styles/tokens.css" />
+    <link rel="stylesheet" href="src/shared/styles/base.css" />
+    <link rel="stylesheet" href="src/shared/styles/layout.css" />
+    <link rel="stylesheet" href="src/shared/styles/components.css" />
+    <link rel="stylesheet" href="src/features/privacy/styles/privacy.css" />
+  </head>
+  <body data-feature="privacy">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- Header Compartido -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand-link" href="index.html" aria-label="Inicio de Nido">
+            <img
+              class="brand-logo"
+              src="assets/images/app_icon.png"
+              alt="Logo de Nido"
+              width="38"
+              height="38"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <span class="brand-text">
+              <span class="brand-name">Nido</span>
+              <span class="brand-tagline">Finanzas del Hogar</span>
+            </span>
+          </a>
+
+          <nav class="header-nav" aria-label="Navegación principal">
+            <a class="nav-link" href="index.html">Inicio</a>
+            <a class="nav-link" href="index.html#demo">Demo y Tutoriales</a>
+            <a class="nav-link" href="privacidad.html" aria-current="page">Política de Privacidad</a>
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              class="icon-btn"
+              data-theme-toggle
+              aria-label="Cambiar tema claro u oscuro"
+              aria-pressed="false"
+            >
+              <svg data-icon-moon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+              </svg>
+              <svg data-icon-sun width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="icon-btn menu-toggle-btn"
+              data-menu-toggle
+              aria-label="Abrir menú de navegación"
+              aria-expanded="false"
+              aria-controls="mobile-nav-menu"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-menu" class="mobile-nav" data-mobile-nav aria-label="Navegación móvil">
+        <div class="container">
+          <ul class="mobile-nav-list">
+            <li><a class="nav-link" href="index.html">Inicio</a></li>
+            <li><a class="nav-link" href="index.html#demo">Demo y Tutoriales</a></li>
+            <li><a class="nav-link" href="privacidad.html" aria-current="page">Política de Privacidad</a></li>
+            <li><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido-principal" class="main-content">
+      <!-- Encabezado de Política -->
+      <section class="policy-hero" aria-labelledby="titulo-politica">
+        <div class="container">
+          <div class="policy-hero-top">
+            <span class="badge badge--success">100 % Local y Privada</span>
+            <span class="badge badge--primary">Sin permiso de Internet</span>
+            <span class="badge badge--neutral">Android · <span data-site-package>com.nido.nido</span></span>
+          </div>
+
+          <h1 id="titulo-politica" class="policy-title">Política de Privacidad de Nido</h1>
+          <p class="policy-subtitle">
+            Tu información financiera familiar pertenece únicamente a tu hogar. Nido funciona completamente sin conexión
+            a internet y no recolecta, transmite ni comparte tus datos personales o financieros con terceros.
+          </p>
+
+          <div class="policy-meta-row">
+            <div class="policy-meta-list">
+              <span class="policy-meta-item">
+                <strong>Aplicación:</strong> Nido — Finanzas del Hogar
+              </span>
+              <span class="policy-meta-item">
+                <strong>Elaborado por:</strong>
+                <a data-site-company href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">AA Consultoría y Desarrollo</a>
+              </span>
+              <span class="policy-meta-item">
+                <strong>Paquete:</strong> <code data-site-package>com.nido.nido</code>
+              </span>
+              <span class="policy-meta-item">
+                <strong>Última actualización:</strong> <span data-site-updated>26 de diciembre de 2026</span>
+              </span>
+            </div>
+
+            <div class="policy-actions no-print">
+              <button type="button" class="btn btn--tonal btn--sm" data-copy-policy-url>
+                Copiar enlace
+              </button>
+              <button type="button" class="btn btn--outline btn--sm" data-print-policy>
+                Imprimir / PDF
+              </button>
+            </div>
+          </div>
+
+          <!-- Resumen en 30 segundos -->
+          <div class="privacy-highlights" aria-label="Resumen rápido de privacidad">
+            <div class="highlight-card">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <h2>Cero recolección de datos</h2>
+              <p>No creamos cuentas en servidores ni enviamos tus gastos, saldos o comprobantes a ninguna nube.</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="2" y1="2" x2="22" y2="22" />
+                  <path d="M8.5 16.7a5 5 0 0 1 7 0" />
+                  <path d="M2 8.82a15 15 0 0 1 4.17-2.65" />
+                  <path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76" />
+                  <path d="M16.85 11.25a10 10 0 0 1 2.22 1.68" />
+                  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />
+                  <line x1="12" y1="20" x2="12.01" y2="20" />
+                </svg>
+              </span>
+              <h2>Sin permiso INTERNET</h2>
+              <p>El manifiesto oficial de Android no solicita acceso a internet, analíticas ni anuncios.</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </span>
+              <h2>Protección en el dispositivo</h2>
+              <p>PIN con sal SHA-256 en Android Keystore, biometría, bloqueo de capturas y respaldos AES-256.</p>
+            </div>
+
+            <div class="highlight-card">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="3 6 5 6 21 6" />
+                  <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+                  <path d="M10 11v6M14 11v6" />
+                </svg>
+              </span>
+              <h2>Eliminación inmediata</h2>
+              <p>Puedes borrar toda tu base de datos al instante desde Ajustes o desinstalando la aplicación.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cuerpo de la Política con Índice Lateral -->
+      <div class="container">
+        <div class="policy-layout">
+          <aside class="policy-toc-aside no-print" aria-label="Índice de secciones">
+            <details class="policy-toc-card" data-privacy-toc>
+              <summary class="policy-toc-summary">
+                <span>Contenido del documento</span>
+                <span aria-hidden="true">▾</span>
+              </summary>
+              <ol class="policy-toc-list">
+                <li><a class="policy-toc-link" href="#alcance">1. Información general y alcance</a></li>
+                <li><a class="policy-toc-link" href="#cero-recoleccion">2. Cero recolección de datos</a></li>
+                <li><a class="policy-toc-link" href="#datos-locales">3. Datos guardados en tu equipo</a></li>
+                <li><a class="policy-toc-link" href="#permisos">4. Permisos de Android</a></li>
+                <li><a class="policy-toc-link" href="#seguridad">5. Seguridad y cifrado local</a></li>
+                <li><a class="policy-toc-link" href="#respaldos">6. Respaldos ZIP y exportación CSV</a></li>
+                <li><a class="policy-toc-link" href="#terceros">7. Servicios de terceros</a></li>
+                <li><a class="policy-toc-link" href="#eliminacion">8. Retención y eliminación de datos</a></li>
+                <li><a class="policy-toc-link" href="#menores">9. Privacidad de menores</a></li>
+                <li><a class="policy-toc-link" href="#contacto">10. Cambios y contacto</a></li>
+              </ol>
+            </details>
+          </aside>
+
+          <article class="policy-article">
+            <!-- 1. Alcance -->
+            <section id="alcance" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">01</span>
+                <h2>Información general y alcance</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  La presente Política de Privacidad describe cómo la aplicación móvil <strong>Nido — Finanzas del Hogar</strong>
+                  (identificador de paquete Android <code data-site-package>com.nido.nido</code>), elaborada y publicada por
+                  <strong>AA Consultoría y Desarrollo</strong> (liderada por <strong>Andy Agurto Urcia</strong>, Trujillo, Perú),
+                  trata la información ingresada por el usuario.
+                </p>
+                <p>
+                  Al instalar y utilizar Nido, confirmas que comprendes que se trata de una herramienta de gestión financiera
+                  personal y familiar diseñada bajo un enfoque estricto de <strong>privacidad por diseño (Privacy by Design)</strong>
+                  y funcionamiento <strong>100 % local (offline-first)</strong>.
+                </p>
+              </div>
+            </section>
+
+            <!-- 2. Cero Recolección -->
+            <section id="cero-recoleccion" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">02</span>
+                <h2>Principio de cero recolección y funcionamiento sin internet</h2>
+              </div>
+              <div class="policy-prose">
+                <div class="callout callout--privacy">
+                  <svg class="callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                  <p>
+                    <strong>Compromiso técnico verificable:</strong> Nido <strong>no solicita el permiso <code>android.permission.INTERNET</code></strong>
+                    en su compilación de producción para Google Play. Por arquitectura, la aplicación es técnicamente incapaz de
+                    enviar información a servidores externos.
+                  </p>
+                </div>
+                <p>En consecuencia, el desarrollador de Nido:</p>
+                <ul>
+                  <li><strong>No recopila</strong> datos personales identificables (nombre, correo, teléfono, DNI, dirección o ubicación).</li>
+                  <li><strong>No accede ni recibe</strong> información financiera, cuentas bancarias, montos, presupuestos, metas ni deudas.</li>
+                  <li><strong>No utiliza</strong> SDKs de publicidad, analítica de comportamiento, rastreadores de terceros ni reportes automáticos de fallos en línea.</li>
+                  <li><strong>No vende, alquila ni comparte</strong> datos de usuarios bajo ninguna circunstancia, ya que nunca salen de tu dispositivo.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- 3. Datos guardados localmente -->
+            <section id="datos-locales" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">03</span>
+                <h2>Datos almacenados exclusivamente en tu dispositivo</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Toda la información que registras en Nido se almacena únicamente dentro del almacenamiento privado (sandbox)
+                  de la aplicación en tu dispositivo Android, utilizando una base de datos local SQLite:
+                </p>
+                <ul>
+                  <li><strong>Registros financieros del hogar:</strong> cuentas y bolsillos, ingresos, gastos, transferencias, categorías personalizadas, presupuestos mensuales, gastos e ingresos fijos, proyectos del hogar con cotizaciones, metas de ahorro, deudas, préstamos y tarjetas de crédito.</li>
+                  <li><strong>Bitácora local de auditoría:</strong> historial inmutable de cambios realizados por ti dentro de la app para tu propio control y transparencia familiar.</li>
+                  <li><strong>Fotografías adjuntas opcionales:</strong> fotos de comprobantes, boletas o cotizaciones que decidas adjuntar mediante cámara o galería; se copian únicamente en carpetas locales privadas de la app (<code>comprobantes_fotos/</code> y <code>cotizaciones_fotos/</code>).</li>
+                  <li><strong>Preferencias locales:</strong> moneda seleccionada, tema visual, umbral de alertas de presupuesto y configuración de recordatorios locales.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- 4. Permisos Android -->
+            <section id="permisos" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">04</span>
+                <h2>Permisos de Android utilizados</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Nido solicita únicamente el mínimo conjunto de permisos locales necesarios para ofrecer sus funciones de
+                  seguridad, adjuntos y recordatorios:
+                </p>
+              </div>
+              <div class="table-wrap" style="margin-top: var(--space-4);">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Permiso / Capacidad</th>
+                      <th>Estado</th>
+                      <th>Finalidad estricta en Nido</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><code>POST_NOTIFICATIONS</code></td>
+                      <td><span class="badge badge--neutral">Opcional</span></td>
+                      <td>Mostrar recordatorios locales programados en el dispositivo (vía <code>AlarmManager</code>) para vencimientos de gastos fijos. Funciona 100 % offline.</td>
+                    </tr>
+                    <tr>
+                      <td><code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code></td>
+                      <td><span class="badge badge--neutral">Opcional</span></td>
+                      <td>Permitir el desbloqueo biométrico (huella o rostro) mediante la API nativa de Android. Nido nunca lee, almacena ni recibe tus datos biométricos.</td>
+                    </tr>
+                    <tr>
+                      <td>Cámara y Selector de Galería</td>
+                      <td><span class="badge badge--neutral">Bajo demanda</span></td>
+                      <td>Activados únicamente cuando pulsas "Tomar Foto" o "Galería" para adjuntar una boleta o cotización en el almacenamiento privado local del dispositivo.</td>
+                    </tr>
+                    <tr>
+                      <td><code>INTERNET</code> / Red</td>
+                      <td><span class="badge badge--success">No solicitado</span></td>
+                      <td>Nido no declara permiso de acceso a internet ni realiza conexiones remotas en segundo plano.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 5. Seguridad -->
+            <section id="seguridad" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">05</span>
+                <h2>Seguridad y protección de los datos locales</h2>
+              </div>
+              <div class="policy-prose">
+                <p>Para proteger la privacidad financiera frente a accesos no autorizados en el teléfono o tablet, Nido implementa:</p>
+                <ul>
+                  <li><strong>PIN de acceso de 4 dígitos:</strong> nunca se guarda en texto plano; se protege con una sal aleatoria criptográfica de 32 bytes y hash SHA-256 almacenado en el almacén seguro del sistema operativo (Android Keystore).</li>
+                  <li><strong>Desbloqueo biométrico local:</strong> autenticado directamente por el hardware y el sistema operativo de tu dispositivo.</li>
+                  <li><strong>Bloqueo de capturas de pantalla (<code>FLAG_SECURE</code>):</strong> opción configurable en Ajustes que impide capturas de pantalla y oculta el contenido financiero en la vista de aplicaciones recientes.</li>
+                  <li><strong>Aislamiento de copias automáticas (<code>allowBackup="false"</code>):</strong> desactiva respaldos automáticos no cifrados en la nube del sistema operativo para evitar copias silenciosas sin tu consentimiento explícito.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- 6. Respaldos y CSV -->
+            <section id="respaldos" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">06</span>
+                <h2>Respaldos portátiles (`.zip`) y exportación CSV</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Desde la sección de Ajustes y Reportes, tú decides voluntariamente si deseas generar una copia de seguridad
+                  en formato <code>.zip</code> o exportar reportes en formato <code>.csv</code>:
+                </p>
+                <ul>
+                  <li><strong>Cifrado AES-256 opcional:</strong> puedes proteger tu archivo de respaldo <code>.zip</code> con una contraseña elegida por ti y validación de integridad SHA-256. El desarrollador no almacena ni puede recuperar esa contraseña.</li>
+                  <li><strong>Control de compartición:</strong> si decides guardar o enviar tu respaldo o CSV mediante servicios externos de tu elección (como Google Drive, correo electrónico, memoria USB o aplicaciones de mensajería), dichos archivos pasarán a regirse por tu configuración de privacidad y las políticas del servicio que hayas elegido.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- 7. Servicios de terceros -->
+            <section id="terceros" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">07</span>
+                <h2>Servicios de terceros y Google Play</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Nido no integra plataformas de publicidad, redes sociales ni herramientas de analítica de terceros dentro de la aplicación.
+                </p>
+                <p>
+                  La descarga, instalación, actualización y gestión de pago único de la aplicación se realizan exclusivamente
+                  a través de <strong>Google Play Store</strong>, operada por Google LLC. Cualquier dato de facturación o descarga
+                  gestionado por la tienda está sujeto a la
+                  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.
+                </p>
+              </div>
+            </section>
+
+            <!-- 8. Retención y eliminación -->
+            <section id="eliminacion" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">08</span>
+                <h2>Retención y eliminación de datos</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Dado que todos tus datos residen exclusivamente en tu dispositivo, tú conservas el control total sobre su
+                  permanencia y eliminación sin necesidad de enviar solicitudes a ningún servidor:
+                </p>
+                <ol>
+                  <li><strong>Desde dentro de Nido:</strong> abre <em>Ajustes → Datos de Prueba y Reseteo → Restablecer Base Limpia</em> para eliminar todas las cuentas, movimientos, presupuestos, metas, deudas y proyectos conservando la estructura inicial.</li>
+                  <li><strong>Desde Android:</strong> ve a <em>Configuración del dispositivo → Aplicaciones → Nido → Almacenamiento → Borrar datos</em>.</li>
+                  <li><strong>Desinstalación:</strong> al desinstalar Nido de tu dispositivo, Android elimina permanentemente la base de datos SQLite local, el PIN guardado y las fotos privadas adjuntas.</li>
+                </ol>
+                <p>
+                  Si conservaste copias de respaldo manuales (<code>.zip</code>) o archivos <code>.csv</code> fuera de la aplicación,
+                  podrás eliminarlos directamente desde la carpeta o servicio donde los hayas guardado.
+                </p>
+              </div>
+            </section>
+
+            <!-- 9. Menores -->
+            <section id="menores" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">09</span>
+                <h2>Privacidad de menores</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Nido es una aplicación de organización financiera doméstica diseñada para personas adultas y responsables
+                  del presupuesto del hogar. No está dirigida a menores de 13 años (ni menores según la edad mínima legal de
+                  cada jurisdicción) y, debido a su arquitectura 100 % local, no recopila conscientemente información personal
+                  de menores ni de ningún otro usuario.
+                </p>
+              </div>
+            </section>
+
+            <!-- 10. Cambios y Contacto -->
+            <section id="contacto" class="policy-section">
+              <div class="policy-section-header">
+                <span class="policy-section-num">10</span>
+                <h2>Cambios en esta política y contacto</h2>
+              </div>
+              <div class="policy-prose">
+                <p>
+                  Podemos actualizar esta Política de Privacidad para reflejar mejoras en la aplicación o requisitos
+                  normativos de Google Play. Cualquier cambio será publicado en esta misma dirección web indicando la
+                  nueva fecha de actualización en la parte superior.
+                </p>
+                <p>
+                  Si tienes consultas sobre esta Política de Privacidad o sobre el funcionamiento de Nido, puedes escribirnos
+                  directamente a través del canal oficial de soporte:
+                </p>
+
+                <div class="contact-box">
+                  <div><strong>Aplicación:</strong> Nido — Finanzas del Hogar (<code data-site-package>com.nido.nido</code>)</div>
+                  <div>
+                    <strong>Elaborado por:</strong>
+                    <a data-site-company href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">AA Consultoría y Desarrollo</a>
+                    · Andy Agurto Urcia (Trujillo, Perú)
+                  </div>
+                  <div>
+                    <strong>Sitio web oficial:</strong>
+                    <a data-site-website href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">andyagurto.github.io</a>
+                  </div>
+                  <div>
+                    <strong>Correo de soporte y privacidad:</strong>
+                    <a data-site-email href="mailto:druagurto@hotmail.com">druagurto@hotmail.com</a>
+                  </div>
+                  <div>
+                    <strong>WhatsApp de soporte:</strong>
+                    <a href="https://wa.me/51933441897?text=Hola%20Andy%2C%20tengo%20una%20consulta%20sobre%20la%20app%20Nido%20de%20AA%20Consultor%C3%ADa%20y%20Desarrollo." target="_blank" rel="noopener noreferrer">+51 933 441 897</a>
+                  </div>
+                  <div><strong>Fecha de vigencia:</strong> <span data-site-updated>26 de diciembre de 2026</span></div>
+                </div>
+              </div>
+            </section>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer Compartido -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand-link" href="index.html">
+              <img
+                class="brand-logo"
+                src="assets/images/app_icon.png"
+                alt="Logo de Nido"
+                width="38"
+                height="38"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="brand-text">
+                <span class="brand-name">Nido</span>
+                <span class="brand-tagline">Tu hogar, en equilibrio</span>
+              </span>
+            </a>
+            <p class="footer-desc">
+              Gestión integral de finanzas familiares 100 % local, privada y sin suscripciones.
+              Elaborado por <strong>AA Consultoría y Desarrollo</strong> (Trujillo, Perú). Este sitio web tampoco
+              utiliza cookies de rastreo ni analíticas de terceros.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Enlaces</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Página principal</a></li>
+              <li><a href="privacidad.html">Política de Privacidad</a></li>
+              <li><a href="index.html#demo">Demo, Fotos y Tutoriales</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">AA Consultoría y Desarrollo</h3>
+            <ul class="footer-links">
+              <li><a data-site-website href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">andyagurto.github.io</a></li>
+              <li><a data-site-email href="mailto:druagurto@hotmail.com">druagurto@hotmail.com</a></li>
+              <li><a href="https://wa.me/51933441897?text=Hola%20Andy%2C%20tengo%20una%20consulta%20sobre%20la%20app%20Nido%20de%20AA%20Consultor%C3%ADa%20y%20Desarrollo." target="_blank" rel="noopener noreferrer">WhatsApp: +51 933 441 897</a></li>
+              <li><a href="#eliminacion">Cómo eliminar tus datos</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span data-site-year>2026</span> Nido — Elaborado por <a data-site-company href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">AA Consultoría y Desarrollo</a> · Trujillo, Perú.</span>
+          <span>Paquete oficial: <code data-site-package>com.nido.nido</code></span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/app/bootstrap.js"></script>
+  </body>
+</html>

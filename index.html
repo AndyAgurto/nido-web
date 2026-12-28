@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nido — Finanzas del Hogar (100 % Local y Privada)</title>
+    <meta
+      name="description"
+      content="Nido — Finanzas del Hogar, elaborado por AA Consultoría y Desarrollo: app Android 100 % local, sin internet, sin anuncios, con metas de ahorro, control de deudas y respaldos cifrados AES-256."
+    />
+    <meta name="theme-color" content="#0D5D38" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nido — Finanzas del Hogar 100 % Local" />
+    <meta
+      property="og:description"
+      content="Cuentas, presupuestos, gastos fijos, proyectos, metas de ahorro y deudas en tu celular con privacidad absoluta."
+    />
+    <meta property="og:image" content="assets/images/app_icon.png" />
+
+    <link rel="icon" type="image/png" href="assets/images/app_icon.png" />
+    <link rel="prefetch" href="privacidad.html" />
+
+    <!-- Evitar parpadeo de tema antes del primer pintado -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nido_web_theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Estilos compartidos y del feature Showcase -->
+    <link rel="stylesheet" href="src/shared/styles/tokens.css" />
+    <link rel="stylesheet" href="src/shared/styles/base.css" />
+    <link rel="stylesheet" href="src/shared/styles/layout.css" />
+    <link rel="stylesheet" href="src/shared/styles/components.css" />
+    <link rel="stylesheet" href="src/features/showcase/styles/showcase.css" />
+  </head>
+  <body data-feature="showcase">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- Header Compartido -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand-link" href="index.html" aria-label="Inicio de Nido">
+            <img
+              class="brand-logo"
+              src="assets/images/app_icon.png"
+              alt="Logo de Nido"
+              width="38"
+              height="38"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <span class="brand-text">
+              <span class="brand-name">Nido</span>
+              <span class="brand-tagline">Finanzas del Hogar</span>
+            </span>
+          </a>
+
+          <nav class="header-nav" aria-label="Navegación principal">
+            <a class="nav-link" href="index.html" aria-current="page">Inicio</a>
+            <a class="nav-link" href="#caracteristicas">Funciones</a>
+            <a class="nav-link" href="#demo">Demo y Tutoriales</a>
+            <a class="nav-link" href="privacidad.html">Política de Privacidad</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              class="icon-btn"
+              data-theme-toggle
+              aria-label="Cambiar tema claro u oscuro"
+              aria-pressed="false"
+            >
+              <svg data-icon-moon width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+              </svg>
+              <svg data-icon-sun width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="icon-btn menu-toggle-btn"
+              data-menu-toggle
+              aria-label="Abrir menú de navegación"
+              aria-expanded="false"
+              aria-controls="mobile-nav-menu"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-menu" class="mobile-nav" data-mobile-nav aria-label="Navegación móvil">
+        <div class="container">
+          <ul class="mobile-nav-list">
+            <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+            <li><a class="nav-link" href="#caracteristicas">Funciones</a></li>
+            <li><a class="nav-link" href="#demo">Demo y Tutoriales</a></li>
+            <li><a class="nav-link" href="privacidad.html">Política de Privacidad</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido-principal" class="main-content">
+      <!-- Hero Principal -->
+      <section class="hero-section" aria-labelledby="hero-titulo">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-badges">
+                <span class="badge badge--success">100 % Local y Offline</span>
+                <span class="badge badge--primary">Sin suscripciones ni anuncios</span>
+                <span class="badge badge--neutral">Elaborado por AA Consultoría y Desarrollo</span>
+              </div>
+
+              <h1 id="hero-titulo" class="hero-title">
+                Tu hogar, en <span class="hero-title-accent">equilibrio financiero</span> y total privacidad.
+              </h1>
+
+              <p class="hero-lead">
+                Nido reúne tus cuentas, presupuestos, gastos fijos, proyectos del hogar, metas de ahorro y deudas en
+                una sola aplicación Android diseñada para funcionar sin conexión a internet y sin recopilar tus datos.
+              </p>
+
+              <div class="hero-cta-group">
+                <a class="btn btn--primary" href="privacidad.html">
+                  Leer Política de Privacidad
+                </a>
+                <a class="btn btn--outline" href="#demo">
+                  Ver Demo y Tutoriales
+                </a>
+              </div>
+            </div>
+
+            <aside class="hero-trust-card" aria-label="Garantías de privacidad de Nido">
+              <div class="hero-trust-brand">
+                <img
+                  class="hero-trust-logo"
+                  src="assets/images/logo.png"
+                  alt="Emblema oficial de Nido"
+                  width="64"
+                  height="64"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+                <div>
+                  <h2 style="font-size: var(--text-xl);">Privacidad Verificable</h2>
+                  <p style="font-size: var(--text-sm); color: var(--color-text-muted);">
+                    Paquete Android <code data-site-package>com.nido.nido</code>
+                  </p>
+                </div>
+              </div>
+
+              <ul class="hero-trust-list">
+                <li class="hero-trust-item">
+                  <span class="hero-trust-check" aria-hidden="true">✓</span>
+                  <span><strong>Cero permiso INTERNET:</strong> tus movimientos nunca salen de tu celular o tablet.</span>
+                </li>
+                <li class="hero-trust-item">
+                  <span class="hero-trust-check" aria-hidden="true">✓</span>
+                  <span><strong>Respaldo portátil AES-256:</strong> exporta y restaura tu base SQLite con contraseña opcional.</span>
+                </li>
+                <li class="hero-trust-item">
+                  <span class="hero-trust-check" aria-hidden="true">✓</span>
+                  <span><strong>Seguridad local:</strong> PIN de 4 dígitos (SHA-256), biometría y bloqueo de capturas.</span>
+                </li>
+                <li class="hero-trust-item">
+                  <span class="hero-trust-check" aria-hidden="true">✓</span>
+                  <span><strong>Bitácora inmutable:</strong> auditoría completa de cada creación, edición o anulación.</span>
+                </li>
+              </ul>
+              <p style="font-size: var(--text-xs); color: var(--color-text-muted); border-top: 1px solid var(--color-border); padding-top: var(--space-3);">
+                Elaborado por
+                <a data-site-company href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">AA Consultoría y Desarrollo</a>
+                · Innovación · Tecnología · Soluciones
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pilares de la aplicación -->
+      <section id="caracteristicas" class="page-section" aria-labelledby="titulo-funciones">
+        <div class="container">
+          <div class="section-heading">
+            <span class="badge badge--primary" style="width: fit-content;">Pensado para familias reales</span>
+            <h2 id="titulo-funciones">Todo lo que tu economía doméstica necesita</h2>
+            <p>
+              Construido con precisión exacta en céntimos (cero errores de redondeo) y adaptado para teléfonos y tablets Android.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <h3>Cuentas, Bolsillos y Movimientos</h3>
+              <p>Controla bancos, billeteras digitales y efectivo, edita o duplica registros con historial de cambios y adjunta fotos locales de boletas.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3>Gastos Fijos y Presupuestos</h3>
+              <p>Genera tus obligaciones mensuales en un toque, recibe recordatorios locales offline y configura alertas personalizables al 50, 75, 80 o 90 %.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3>Metas de Ahorro</h3>
+              <p>Define objetivos con fecha límite y conoce exactamente cuánto ahorrar al día, semana o mes para alcanzarlos sin estrés.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3>Deudas y Tarjetas de Crédito</h3>
+              <p>Registra préstamos recibidos/otorgados, controla tu línea de crédito usada y disponible sin duplicar gastos y simula cuotas con TEA.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3>Proyectos del Hogar y Cotizaciones</h3>
+              <p>Planifica remodelaciones o compras grandes por partidas, compara cotizaciones de proveedores con foto y mide tu avance real.</p>
+            </article>
+
+            <article class="pillar-card">
+              <h3>Proyecciones y Reportes Avanzados</h3>
+              <p>Anticipa tu saldo al cierre de mes, revisa tu Patrimonio Neto, el resumen anual, el ranking Top 10 de gastos y exporta/importa CSV.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Módulo Demo (Preparado para fotos, videos y tutoriales) -->
+      <section id="demo" class="page-section demo-section" aria-labelledby="titulo-demo">
+        <div class="container" data-demo-hub>
+          <div class="section-heading">
+            <span class="badge badge--accent" style="width: fit-content;">Próximamente — Galería interactiva</span>
+            <h2 id="titulo-demo">Demo, Capturas y Tutoriales</h2>
+            <p>
+              Estamos preparando las capturas oficiales, videos cortos y guías paso a paso de Nido.
+              Mientras tanto, ya puedes revisar los primeros tutoriales rápidos de uso.
+            </p>
+          </div>
+
+          <div class="demo-tabs" role="tablist" aria-label="Categorías de demostración">
+            <button
+              type="button"
+              class="demo-tab"
+              role="tab"
+              aria-selected="true"
+              data-tab-key="fotos"
+            >
+              Capturas (Fotos)
+            </button>
+            <button
+              type="button"
+              class="demo-tab"
+              role="tab"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab-key="videos"
+            >
+              Videos Demo
+            </button>
+            <button
+              type="button"
+              class="demo-tab"
+              role="tab"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab-key="tutoriales"
+            >
+              Tutoriales
+            </button>
+          </div>
+
+          <div data-demo-panel role="tabpanel">
+            <!-- Fallback estático visible incluso sin JavaScript -->
+            <div class="demo-grid">
+              <article class="media-card">
+                <div class="media-frame">
+                  <span class="badge badge--primary">Próximamente</span>
+                  <strong style="font-size: 0.9rem;">Capturas oficiales de Nido</strong>
+                </div>
+                <div class="media-card-body">
+                  <h3>Dashboard, Movimientos, Metas y Deudas</h3>
+                  <p>Galería visual de las pantallas principales de la aplicación en móvil y tablet.</p>
+                </div>
+              </article>
+              <article class="media-card">
+                <div class="media-frame">
+                  <span class="badge badge--primary">Próximamente</span>
+                  <strong style="font-size: 0.9rem;">Videos y tutoriales rápidos</strong>
+                </div>
+                <div class="media-card-body">
+                  <h3>Guías prácticas en menos de 3 minutos</h3>
+                  <p>Aprende a configurar presupuestos, controlar tarjetas y respaldar tu información con AES-256.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA directo a Política de Privacidad -->
+      <section class="page-section" aria-labelledby="titulo-cta-privacidad">
+        <div class="container">
+          <div class="privacy-cta-banner">
+            <div>
+              <h2 id="titulo-cta-privacidad">¿Buscas la Política de Privacidad oficial?</h2>
+              <p>
+                Consulta el detalle completo sobre cero recolección de datos, permisos de Android, seguridad local y
+                eliminación inmediata de información para Google Play.
+              </p>
+            </div>
+            <a class="btn btn--light" href="privacidad.html">
+              Ir a Política de Privacidad →
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox modal para ampliar fotos del catálogo Demo -->
+    <dialog id="nido-lightbox" class="media-lightbox" aria-labelledby="lightbox-titulo">
+      <div class="media-lightbox-header">
+        <strong id="lightbox-titulo" data-lightbox-heading>Vista previa</strong>
+        <button type="button" class="btn btn--outline btn--sm" data-lightbox-close>Cerrar</button>
+      </div>
+      <img src="" alt="" />
+    </dialog>
+
+    <!-- Footer Compartido -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand-link" href="index.html">
+              <img
+                class="brand-logo"
+                src="assets/images/app_icon.png"
+                alt="Logo de Nido"
+                width="38"
+                height="38"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="brand-text">
+                <span class="brand-name">Nido</span>
+                <span class="brand-tagline">Tu hogar, en equilibrio</span>
+              </span>
+            </a>
+            <p class="footer-desc">
+              Finanzas del hogar 100 % locales y privadas para Android. Sin cuentas en servidores, sin rastreo y sin
+              publicidad. Elaborado por <strong>AA Consultoría y Desarrollo</strong> (Andy Agurto Urcia · Trujillo, Perú).
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-title">Secciones</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="#caracteristicas">Funciones</a></li>
+              <li><a href="#demo">Demo y Tutoriales</a></li>
+              <li><a href="privacidad.html">Política de Privacidad</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-title">AA Consultoría y Desarrollo</h3>
+            <ul class="footer-links">
+              <li><a data-site-website href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">andyagurto.github.io</a></li>
+              <li><a data-site-email href="mailto:druagurto@hotmail.com">druagurto@hotmail.com</a></li>
+              <li><a href="https://wa.me/51933441897?text=Hola%20Andy%2C%20tengo%20una%20consulta%20sobre%20la%20app%20Nido%20de%20AA%20Consultor%C3%ADa%20y%20Desarrollo." target="_blank" rel="noopener noreferrer">WhatsApp: +51 933 441 897</a></li>
+              <li><a href="privacidad.html#eliminacion">Eliminación de datos</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span data-site-year>2026</span> Nido — Elaborado por <a data-site-company href="https://andyagurto.github.io" target="_blank" rel="noopener noreferrer">AA Consultoría y Desarrollo</a> · Trujillo, Perú.</span>
+          <span>Paquete oficial: <code data-site-package>com.nido.nido</code></span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/app/bootstrap.js"></script>
+  </body>
+</html>
